@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-10-13T11:58:04+08:00
 title: "Changelog"
 description: "Notable changes in each Rackd release"
 layout: changelog

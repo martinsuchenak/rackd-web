@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-07T21:10:03+08:00
 title: "Rackd Documentation"
 description: "Open-source IP Address Management (IPAM) and Device Inventory System"
 weight: 1

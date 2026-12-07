@@ -3,7 +3,6 @@ languageCode = 'en-us'
 title = 'Rackd'
 theme = 'docstone'
 enableRobotsTXT = true
-enableGitInfo = true
 # Category and tag pages aren't used; the docs group pages with the `category` param instead.
 disableKinds = ['taxonomy', 'term']
 
@@ -329,3 +328,8 @@ paginate = 10
 [outputs]
   home = ['HTML', 'RSS', 'llms']
   section = ['HTML', 'RSS']
+
+# Page dates come from each page's lastmod front matter. Cloudflare Pages builds
+# from a shallow clone, so git dates would show the latest commit on every page.
+[frontmatter]
+lastmod = ['lastmod']

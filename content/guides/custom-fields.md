@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-03-09T22:03:15+08:00
 title: "Custom Fields"
 description: "Define custom metadata for devices and networks"
 weight: 12

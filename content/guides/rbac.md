@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-03-09T22:03:15+08:00
 title: "Role-Based Access Control"
 description: "Fine-grained permissions with RBAC"
 weight: 16

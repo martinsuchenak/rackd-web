@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-03-09T22:02:51+08:00
 title: "Managing Devices"
 description: "Track and manage your infrastructure devices"
 weight: 1

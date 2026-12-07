@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-03-09T14:56:08+08:00
 title: "Web UI"
 description: "Navigate the Rackd web interface"
 weight: 1

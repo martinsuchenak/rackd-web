@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-08-19T07:53:22+08:00
 title: "Deployment Guide"
 description: "Deploy Rackd in production"
 weight: 1

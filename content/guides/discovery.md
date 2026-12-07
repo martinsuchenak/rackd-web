@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-08-19T07:53:22+08:00
 title: "Discovery & Scanning"
 description: "Automated network discovery and device scanning"
 weight: 4

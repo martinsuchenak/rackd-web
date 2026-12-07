@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-03-09T14:56:08+08:00
 title: "Sample Scripts"
 description: "Sample scripts for automating Rackd operations"
 weight: 3

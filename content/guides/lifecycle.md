@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-03-09T22:02:51+08:00
 title: "Device Lifecycle"
 description: "Manage device lifecycle status"
 weight: 6

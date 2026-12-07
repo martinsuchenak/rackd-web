@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-08-19T07:53:22+08:00
 title: "Installation"
 description: "Install Rackd on your platform"
 weight: 1

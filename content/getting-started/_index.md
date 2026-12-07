@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-03-09T22:02:51+08:00
 title: "Getting Started"
 description: "Install, configure, and get up and running with Rackd"
 weight: 1

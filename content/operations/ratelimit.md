@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-08-19T07:53:22+08:00
 title: "Rate Limiting"
 description: "Configure API rate limiting"
 weight: 5

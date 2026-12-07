@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-03-09T22:03:15+08:00
 title: "Full-Text Search"
 description: "Search across all entities"
 weight: 17

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-03-09T14:56:08+08:00
 title: "Discovery Examples"
 description: "Network discovery examples and patterns"
 weight: 2

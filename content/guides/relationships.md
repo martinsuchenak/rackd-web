@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-03-09T22:02:51+08:00
 title: "Device Relationships"
 description: "Track dependencies between devices"
 weight: 5
