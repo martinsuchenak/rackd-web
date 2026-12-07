@@ -4,7 +4,7 @@
   "description": "Rackd IPAM Documentation Website",
   "scripts": {
     "dev": "hugo server -D --navigateToChanged",
-    "build": "hugo --minify && npx pagefind --site public",
+    "build": "git fetch --unshallow --quiet 2>/dev/null; hugo --minify && npx pagefind --site public",
     "build:preview": "hugo -b $DEPLOY_PRIME_URL --minify && npx pagefind --site public",
     "clean": "rm -rf public resources",
     "test:a11y": "pa11y-ci",
