@@ -4,11 +4,6 @@ description: "Open-source IP Address Management (IPAM) and Device Inventory Syst
 weight: 1
 ---
 
-<section class="hero">
-  <h1>Rackd Documentation</h1>
-  <p class="subtitle">Open-source IP Address Management and Device Inventory System</p>
-</section>
-
 ## What is Rackd?
 
 Rackd is a lightweight, self-contained IPAM and device inventory system built with Go and SQLite. It provides a comprehensive solution for managing your infrastructure with no external dependencies.

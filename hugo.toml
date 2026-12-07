@@ -2,6 +2,10 @@ baseURL = 'https://getrackd.dev/'
 languageCode = 'en-us'
 title = 'Rackd'
 theme = 'docstone'
+enableRobotsTXT = true
+enableGitInfo = true
+# Category and tag pages aren't used; the docs group pages with the `category` param instead.
+disableKinds = ['taxonomy', 'term']
 
 # Site parameters
 [params]
@@ -14,6 +18,23 @@ theme = 'docstone'
   # Changelog page: fetched from the rackd repo at build time
   changelogURL = 'https://raw.githubusercontent.com/martinsuchenak/rackd/main/CHANGELOG.md'
   changelogSourceURL = 'https://github.com/martinsuchenak/rackd/blob/main/CHANGELOG.md'
+  # Docstone: sidebar on every page but the home page, and the home page's <title> (under ~65 characters).
+  sidebar = true
+  homeTitle = 'Rackd: open-source IPAM and device inventory'
+  # Who is behind the project, for structured data (JSON-LD) and the footer.
+  authorURL = 'https://github.com/martinsuchenak'
+  publisher = 'Adinko'
+  publisherURL = 'https://adinko.com/'
+  publisherLogo = 'https://adinko.com/brand/adinko-logo-4x.png'
+  offerFree = true
+
+  [[params.footerLinks]]
+    name = 'About Adinko'
+    url = 'https://adinko.com/about/'
+
+  [[params.footerLinks]]
+    name = 'Contact and issues'
+    url = 'https://github.com/martinsuchenak/rackd/issues'
 
   [[params.heroActions]]
     name = 'Get Started'
@@ -270,9 +291,6 @@ theme = 'docstone'
   [caches.getresource]
     maxAge = 0
 
-# Enable necessary features
-enableRobotsTXT = true
-enableGitInfo = true
 
 # Pagination
 paginate = 10
@@ -301,6 +319,13 @@ paginate = 10
     endLevel = 4
 
 # Outputs
+# /llms.txt for language models (the theme's index.llms.txt)
+[outputFormats.llms]
+  mediaType = 'text/plain'
+  baseName = 'llms'
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ['HTML', 'RSS']
+  home = ['HTML', 'RSS', 'llms']
   section = ['HTML', 'RSS']
